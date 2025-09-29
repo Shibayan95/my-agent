@@ -1,0 +1,44 @@
+# compiled output
+/dist
+/node_modules
+.cache
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# OS
+.DS_Store
+
+# Tests
+/coverage
+/.nyc_output
+
+# Multer Uploads
+/uploads
+
+#Screenshots
+/web-screenshots
+/annotation-screenshots
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# IDE - VSCode
+.vscode
+
+# Project exclude paths
+.env
+.env.*
+
+#Swagger File
+swagger-spec.json
